@@ -79,7 +79,20 @@ export const text = {
         title: "Experience & Education",
         list: [
             {
-                "title": "Full Stack Developer",
+                "title": "Software Engineer",
+                "company": "Nexspec",
+                "duration": {
+                    "start": "Jul 2026",
+                    "end": "Present"
+                },
+                "isCurrent": true,
+                "description": [
+                    "Develop and maintain cloud-native media distribution services on <b>AWS</b>, enabling secure, high-speed delivery of entertainment content from major studios to global streaming platforms.",
+                    "Build backend services with <b>Node.js</b>, <b>TypeScript</b>, and <b>GraphQL</b> for high-throughput media processing, metadata management, and content warehouse systems."
+                ]
+            },
+            {
+                "title": "Senior Software Engineer",
                 "company": "Cypod Solutions",
                 "duration": {
                     "start": "May 2025",
