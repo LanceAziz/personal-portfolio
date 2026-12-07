@@ -92,19 +92,34 @@ export const text = {
                 ]
             },
             {
-                "title": "Senior Software Engineer",
+                "title": "Senior Full Stack Developer",
                 "company": "Cypod Solutions",
                 "duration": {
                     "start": "May 2025",
                     "end": "Present"
                 },
-                "isCurrent": true,
-                "description": [
-                    "Built and scaled full-stack solutions by developing a <b>Next.js</b> web dashboard for real-time control, analytics, and reporting, alongside backend services primarily in <b>Python (Flask)</b> and selected services in <b>Golang</b>, handling business logic, device operations, authentication, and integrations, with performance optimization through <b>Redis-based caching</b>.",
-                    "Designed and implemented <b>Pub/Sub–based, event-driven architectures</b> to decouple services and improve scalability, leveraging <b>MQTT</b> topic-based communication implemented using <b>Node.js</b> and <b>Golang</b> for real-time IoT messaging, <b>Apache Kafka</b> for high-throughput event streaming between services, and <b>RabbitMQ</b> with <b>Celery</b> for reliable asynchronous processing and background job execution.",
-                    "Took ownership of the mobile application built with <b>React Native</b>, leading feature development, API integration, bug fixing, and production readiness, and successfully deployed ETIT2GO to both the <a href=\"https://apps.apple.com/eg/app/etit2go/id6751882502\" target=\"_blank\" rel=\"noopener noreferrer\">Apple App Store</a> and <a href=\"https://play.google.com/store/apps/details?id=com.cyfleet&hl=ar\" target=\"_blank\" rel=\"noopener noreferrer\">Google Play Store</a>, managing build pipelines, configurations, store compliance, and release cycles.",
-                    "Took responsibility for <b>DevOps and production infrastructure</b>, managing <b>Docker</b> images on physical (on-premise) machines, including offline image distribution and deployment workflows, and implementing centralized logging and observability using <b>Grafana Loki</b> to support monitoring, debugging, and system stability in production environments."
-                ]
+                "roles": [
+                    {
+                        "title": "Senior Full Stack Developer",
+                        "start": "Nov 2026",
+                        "end": "Present",
+                        "description": [
+                            "Lead technical design across the web, backend, and mobile platforms, mentor developers, and own system architecture and production releases."
+                        ]
+                    },
+                    {
+                        "title": "Full Stack Developer",
+                        "start": "May 2025",
+                        "end": "Nov 2026",
+                        "description": [
+                            "Built and scaled full-stack solutions by developing a <b>Next.js</b> web dashboard for real-time control, analytics, and reporting, alongside backend services primarily in <b>Python (Flask)</b> and selected services in <b>Golang</b>, handling business logic, device operations, authentication, and integrations, with performance optimization through <b>Redis-based caching</b>.",
+                            "Designed and implemented <b>Pub/Sub–based, event-driven architectures</b> to decouple services and improve scalability, leveraging <b>MQTT</b> topic-based communication implemented using <b>Node.js</b> and <b>Golang</b> for real-time IoT messaging, <b>Apache Kafka</b> for high-throughput event streaming between services, and <b>RabbitMQ</b> with <b>Celery</b> for reliable asynchronous processing and background job execution.",
+                            "Took ownership of the mobile application built with <b>React Native</b>, leading feature development, API integration, bug fixing, and production readiness, and successfully deployed ETIT2GO to both the <a href=\"https://apps.apple.com/eg/app/etit2go/id6751882502\" target=\"_blank\" rel=\"noopener noreferrer\">Apple App Store</a> and <a href=\"https://play.google.com/store/apps/details?id=com.cyfleet&hl=ar\" target=\"_blank\" rel=\"noopener noreferrer\">Google Play Store</a>, managing build pipelines, configurations, store compliance, and release cycles.",
+                            "Took responsibility for <b>DevOps and production infrastructure</b>, managing <b>Docker</b> images on physical (on-premise) machines, including offline image distribution and deployment workflows, and implementing centralized logging and observability using <b>Grafana Loki</b> to support monitoring, debugging, and system stability in production environments."
+                        ]
+                    }
+                ],
+                "isCurrent": true
             },
             {
                 "title": "Android Developer",
